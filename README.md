@@ -2,6 +2,8 @@
 
 Platform engineering and applied AI. I build developer platforms and cloud infrastructure, and add AI where it saves on-call time without taking control away from people.
 
+**Website:** [prashidoval.com](https://prashidoval.com), where I write *AI Under the Hood*, notes on running AI in production
+
 **Portfolio and live demos:** [prashi23.github.io/portfolio](https://prashi23.github.io/portfolio/)
 
 | Project | What it is | Try it |
@@ -18,4 +20,4 @@ Platform engineering and applied AI. I build developer platforms and cloud infra
 
 **Tools:** Kubernetes · Terraform · Terragrunt · AWS · GitHub Actions · Argo CD · Kyverno · Kafka · Flink · Iceberg · Python · Claude API
 
-**Elsewhere:** [LinkedIn](https://linkedin.com/in/prashi-doval) · [Twitter](https://twitter.com/prashi_doval)
+**Elsewhere:** [prashidoval.com](https://prashidoval.com) · [LinkedIn](https://linkedin.com/in/prashi-doval) · [Twitter](https://twitter.com/prashi_doval)
